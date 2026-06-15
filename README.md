@@ -95,3 +95,4 @@ src/
   owner-password-only files are read with `ignoreEncryption`.
 
 All processing is local — no servers, no uploads, no telemetry.
+ 
